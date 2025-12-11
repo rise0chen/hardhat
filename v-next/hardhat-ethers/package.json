@@ -43,8 +43,8 @@
     "README.md"
   ],
   "devDependencies": {
-    "@nomicfoundation/hardhat-node-test-reporter": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-test-utils": "workspace:^",
+    "@nomicfoundation/hardhat-node-test-reporter": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-test-utils": "workspace:=",
     "@types/debug": "^4.1.7",
     "@types/node": "^20.14.9",
     "c8": "^9.1.0",
@@ -56,13 +56,13 @@
     "typescript": "~5.8.0"
   },
   "dependencies": {
-    "@nomicfoundation/hardhat-errors": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-utils": "workspace:^3.0.0-next.24",
+    "@nomicfoundation/hardhat-errors": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-utils": "workspace:=3.0.0-next.24",
     "debug": "^4.3.2",
     "ethereum-cryptography": "^2.2.1",
     "ethers": "^6.14.0"
   },
   "peerDependencies": {
-    "hardhat": "workspace:^3.0.0-next.24"
+    "hardhat": "workspace:=3.0.0-next.24"
   }
 }

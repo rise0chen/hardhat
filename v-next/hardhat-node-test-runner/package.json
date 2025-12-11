@@ -42,7 +42,7 @@
     "README.md"
   ],
   "devDependencies": {
-    "@nomicfoundation/hardhat-test-utils": "workspace:^",
+    "@nomicfoundation/hardhat-test-utils": "workspace:=",
     "@types/node": "^20.14.9",
     "c8": "^9.1.0",
     "eslint": "9.25.1",
@@ -52,14 +52,14 @@
     "typescript": "~5.8.0"
   },
   "dependencies": {
-    "@nomicfoundation/hardhat-errors": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-node-test-reporter": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-utils": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-zod-utils": "workspace:^3.0.0-next.24",
+    "@nomicfoundation/hardhat-errors": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-node-test-reporter": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-utils": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-zod-utils": "workspace:=3.0.0-next.24",
     "tsx": "^4.19.3",
     "zod": "^3.23.8"
   },
   "peerDependencies": {
-    "hardhat": "workspace:^3.0.0-next.24"
+    "hardhat": "workspace:=3.0.0-next.24"
   }
 }

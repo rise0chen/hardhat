@@ -49,8 +49,8 @@
     "ora": "^5.4.1"
   },
   "devDependencies": {
-    "@nomicfoundation/eslint-plugin-hardhat-internal-rules": "workspace:^",
-    "@nomicfoundation/eslint-plugin-slow-imports": "workspace:^",
+    "@nomicfoundation/eslint-plugin-hardhat-internal-rules": "workspace:=",
+    "@nomicfoundation/eslint-plugin-slow-imports": "workspace:=",
     "@types/chai": "^4.2.0",
     "@types/fs-extra": "^5.1.0",
     "@types/mocha": ">=9.1.0",
@@ -64,7 +64,7 @@
     "eslint-plugin-import": "2.27.5",
     "eslint-plugin-mocha": "10.4.1",
     "eslint-plugin-prettier": "3.4.0",
-    "hardhat": "workspace:^2.16.0",
+    "hardhat": "workspace:=2.16.0",
     "mocha": "^10.0.0",
     "nyc": "^15.1.0",
     "prettier": "2.4.1",
@@ -74,6 +74,6 @@
     "typescript": "~5.0.0"
   },
   "peerDependencies": {
-    "hardhat": "workspace:^2.16.0"
+    "hardhat": "workspace:=2.16.0"
   }
 }

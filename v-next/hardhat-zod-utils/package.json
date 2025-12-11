@@ -42,8 +42,8 @@
     "README.md"
   ],
   "devDependencies": {
-    "@nomicfoundation/hardhat-node-test-reporter": "workspace:^3.0.0-next.24",
-    "@nomicfoundation/hardhat-test-utils": "workspace:^",
+    "@nomicfoundation/hardhat-node-test-reporter": "workspace:=3.0.0-next.24",
+    "@nomicfoundation/hardhat-test-utils": "workspace:=",
     "@types/node": "^20.14.9",
     "c8": "^9.1.0",
     "eslint": "9.25.1",
@@ -55,7 +55,7 @@
     "zod": "^3.23.8"
   },
   "dependencies": {
-    "@nomicfoundation/hardhat-utils": "workspace:^3.0.0-next.24"
+    "@nomicfoundation/hardhat-utils": "workspace:=3.0.0-next.24"
   },
   "peerDependencies": {
     "zod": "^3.23.8"
